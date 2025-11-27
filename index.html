@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Customer Details Form</title>
+
+    <!-- Inter font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-wrapper">
+      <form id="customerForm" class="form-card" novalidate>
+        <h1 class="form-title">Customer Details:</h1>
+
+        <!-- Full name -->
+        <section id="fullNameGroup" class="form-section form-group">
+          <label class="section-label">
+            Full Name <span class="required-star">*</span>
+          </label>
+          <div class="two-columns">
+            <div class="field">
+              <input
+                id="firstName"
+                type="text"
+                class="input"
+                placeholder="First Name"
+              />
+            </div>
+            <div class="field">
+              <input
+                id="lastName"
+                type="text"
+                class="input"
+                placeholder="Last Name"
+              />
+            </div>
+          </div>
+          <div class="error-message"></div>
+        </section>
+
+        <!-- Address -->
+        <section id="addressGroup" class="form-section form-group">
+          <label class="section-label">
+            Address <span class="required-star">*</span>
+          </label>
+
+          <div class="field">
+            <input
+              id="street1"
+              type="text"
+              class="input"
+              placeholder="Street Address"
+            />
+          </div>
+
+          <div class="field">
+            <input
+              id="street2"
+              type="text"
+              class="input"
+              placeholder="Street Address Line 2"
+            />
+          </div>
+
+          <div class="two-columns">
+            <div class="field">
+              <input id="city" type="text" class="input" placeholder="City" />
+            </div>
+            <div class="field">
+              <input
+                id="state"
+                type="text"
+                class="input"
+                placeholder="State / Province"
+              />
+            </div>
+          </div>
+
+          <div class="field">
+            <input
+              id="postalCode"
+              type="text"
+              class="input"
+              placeholder="Postal / Zip Code"
+            />
+          </div>
+          <div class="error-message"></div>
+        </section>
+
+        <!-- Phone -->
+        <section id="phoneGroup" class="form-section form-group">
+          <label class="section-label">
+            Phone Number <span class="required-star">*</span>
+          </label>
+          <div class="field">
+            <input
+              id="phoneNumber"
+              type="tel"
+              class="input"
+              placeholder="Numbers only"
+            />
+          </div>
+          <div class="error-message"></div>
+        </section>
+
+        <!-- Email -->
+        <section id="emailGroup" class="form-section form-group">
+          <label class="section-label">E-mail</label>
+          <div class="field">
+            <input
+              id="email"
+              type="email"
+              class="input"
+              placeholder="example@domain.com"
+            />
+          </div>
+          <div class="error-message"></div>
+        </section>
+
+        <hr class="divider" />
+
+        <!-- How did you hear -->
+        <section id="hearGroup" class="form-section form-group">
+          <label class="section-label">
+            How did you hear about us? <span class="required-star">*</span>
+          </label>
+          <div class="field">
+            <select id="hearAbout" class="input select">
+              <option value="">Please Select</option>
+              <option value="none">None</option>
+              <option value="newspaper">Newspaper</option>
+              <option value="internet">Internet</option>
+              <option value="magazine">Magazine</option>
+              <option value="other">Other (Please specify...)</option>
+            </select>
+          </div>
+          <div class="error-message"></div>
+        </section>
+
+        <!-- Other text -->
+        <section
+          id="otherTextGroup"
+          class="form-section form-group hidden"
+        >
+          <label class="section-label">
+            Other <span class="required-star">*</span>
+          </label>
+          <div class="field">
+            <input
+              id="otherText"
+              type="text"
+              class="input"
+              placeholder="Please specify..."
+            />
+          </div>
+          <div class="error-message"></div>
+        </section>
+
+        <!-- Feedback -->
+        <section class="form-section form-group" id="feedbackGroup">
+          <label class="section-label">Feedback about us:</label>
+          <textarea
+            id="feedback"
+            class="input textarea"
+            rows="4"
+          ></textarea>
+          <div class="error-message"></div>
+        </section>
+
+        <!-- Suggestions -->
+        <section class="form-section form-group" id="suggestionsGroup">
+          <label class="section-label">
+            Suggestions if any for further improvement:
+          </label>
+          <textarea
+            id="suggestions"
+            class="input textarea"
+            rows="4"
+          ></textarea>
+          <div class="error-message"></div>
+        </section>
+
+        <!-- Recommend us -->
+        <section class="form-section" id="recommendGroup">
+          <span class="section-label">
+            Will you be willing to recommend us?
+          </span>
+
+          <div class="checkbox-group">
+            <label class="checkbox-option">
+              <input type="checkbox" name="recommend" value="Yes" />
+              <span class="checkbox-label">Yes</span>
+            </label>
+
+            <label class="checkbox-option">
+              <input type="checkbox" name="recommend" value="Maybe" />
+              <span class="checkbox-label">Maybe</span>
+            </label>
+
+            <label class="checkbox-option">
+              <input type="checkbox" name="recommend" value="No" />
+              <span class="checkbox-label">No</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- References table -->
+        <section class="form-section" id="referencesGroup">
+          <span class="section-label">
+            Please give reference of any two people whom you feel:
+          </span>
+
+          <table class="refs-table">
+            <thead>
+              <tr>
+                <th class="refs-index"></th>
+                <th>Full Name</th>
+                <th>Address</th>
+                <th>Contact Number</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="refs-index">1</td>
+                <td>
+                  <input
+                    id="ref1Name"
+                    type="text"
+                    class="input table-input"
+                  />
+                </td>
+                <td>
+                  <input
+                    id="ref1Address"
+                    type="text"
+                    class="input table-input"
+                  />
+                </td>
+                <td>
+                  <input
+                    id="ref1Contact"
+                    type="text"
+                    class="input table-input"
+                  />
+                </td>
+              </tr>
+              <tr>
+                <td class="refs-index">2</td>
+                <td>
+                  <input
+                    id="ref2Name"
+                    type="text"
+                    class="input table-input"
+                  />
+                </td>
+                <td>
+                  <input
+                    id="ref2Address"
+                    type="text"
+                    class="input table-input"
+                  />
+                </td>
+                <td>
+                  <input
+                    id="ref2Contact"
+                    type="text"
+                    class="input table-input"
+                  />
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Submit -->
+        <div class="form-actions">
+          <button type="submit" class="submit-btn">Submit</button>
+        </div>
+      </form>
+    </main>
+
+    <!-- Success modal -->
+    <div id="successModal" class="modal-backdrop">
+      <div class="modal">
+        <div class="modal-icon">
+          <div class="icon-circle">
+            <span class="icon-check">✓</span>
+          </div>
+        </div>
+        <h2 class="modal-title">Thank You!</h2>
+        <p class="modal-text">Your submission has been received.</p>
+        <button id="modalOkBtn" class="submit-btn modal-btn">OK</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

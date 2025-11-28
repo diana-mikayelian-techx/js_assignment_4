@@ -1,14 +1,19 @@
 :root {
   --main-text: rgb(44, 51, 69);
   --secondary-text: rgb(87, 100, 126);
-  --dark-red: rgb(242, 58, 60);
+  --dark-red: rgb(176, 0, 32);
   --light-red: rgb(255, 237, 237);
   --dark-blue: rgb(46, 105, 255);
   --light-blue: rgb(241, 245, 255);
   --table-color: rgb(195, 202, 216);
   --green-color: rgb(24, 189, 91);
   --border-color: rgb(221, 225, 234);
-  --bg-page: #f4f5f9;
+  --shadow-soft-08:rgba(15, 23, 42, 0.08);
+    --light-grey: rgb(216, 220, 226);
+
+  --bg-page:#f4f5f9;
+  --white:#ffffff;
+
 }
 
 *,
@@ -35,10 +40,10 @@ body {
 .form-card {
   width: 100%;
   max-width: 540px;
-  background: #ffffff;
+  background: var(--white);
   border-radius: 4px;
   padding: 24px 32px 32px;
-  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 4px 18px   --shadow-soft-08;
 }
 
 .form-title {
@@ -66,6 +71,12 @@ body {
 
 .field {
   margin-bottom: 8px;
+}
+
+.sub-label {
+  font-size: 11px;
+  color: var(--secondary-text);
+  margin-top: 2px;
 }
 
 .input {
@@ -113,7 +124,7 @@ body {
 /* Errors */
 
 .form-group.has-error {
-  background: var(--light-red);
+  color: var(--light-red);
   border-radius: 4px;
   padding: 10px 10px 12px;
   margin-left: -10px;
@@ -127,8 +138,8 @@ body {
 
 .error-message {
   font-size: 11px;
-  color: var(--dark-red);
-  margin-top: 2px;
+  font-weight: 600; 
+  margin-top: 4px;
   min-height: 14px;
 }
 
@@ -161,32 +172,39 @@ body {
 
 /* References table */
 
+
 .refs-table {
   width: 100%;
   border-collapse: collapse;
   font-size: 12px;
   margin-top: 8px;
+  background: var(--bg-page);
 }
 
 .refs-table th,
 .refs-table td {
   border: 1px solid var(--table-color);
   padding: 4px 6px;
+  /* background: var(--light-grey);   */
 }
 
 .refs-table thead {
-  background: #f9fafb;
+  background: var(--light-grey);
+  font-weight: 500;
 }
 
 .refs-index {
-  width: 26px;
+  width: 50px;
   text-align: center;
+    background: var(--light-grey);
+
 }
 
 .table-input {
   border: none;
   box-shadow: none;
   padding: 4px 6px;
+  background: transparent;
 }
 
 .table-input:focus {
@@ -205,7 +223,9 @@ body {
 .submit-btn {
   border: none;
   border-radius: 3px;
-  padding: 8px 24px;
+  height: 32px;
+  min-width: 150px;
+  padding: 0 24px;
   font-size: 13px;
   font-weight: 500;
   cursor: pointer;
@@ -230,7 +250,7 @@ body {
 }
 
 .modal {
-  background: #ffffff;
+  background: var(--white);
   border-radius: 6px;
   padding: 24px 40px 28px;
   text-align: center;
@@ -254,7 +274,8 @@ body {
 }
 
 .icon-check {
-  font-size: 32px;
+  font-size: 44px;
+  font-weight: 700;
   color: var(--green-color);
 }
 
@@ -270,9 +291,9 @@ body {
   color: var(--secondary-text);
 }
 
-.modal-btn {
+/* .modal-btn {
   width: 100%;
-}
+} */
 
 .hidden {
   display: none;
@@ -283,7 +304,7 @@ body {
   .form-card {
     padding: 20px 16px 24px;
   }
-  
+
   .form-group.has-error {
     margin-left: -4px;
     margin-right: -4px;

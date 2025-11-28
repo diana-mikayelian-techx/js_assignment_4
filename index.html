@@ -28,19 +28,21 @@
                 id="firstName"
                 type="text"
                 class="input"
-                placeholder="First Name"
               />
+              <div class="sub-label">First Name</div>
             </div>
             <div class="field">
               <input
                 id="lastName"
                 type="text"
                 class="input"
-                placeholder="Last Name"
               />
+              <div class="sub-label">Last Name</div>
             </div>
           </div>
-          <div class="error-message"></div>
+          <div class="error-message">
+            
+          </div>
         </section>
 
         <!-- Address -->
@@ -54,8 +56,8 @@
               id="street1"
               type="text"
               class="input"
-              placeholder="Street Address"
             />
+            <div class="sub-label">Street Address</div>
           </div>
 
           <div class="field">
@@ -63,21 +65,22 @@
               id="street2"
               type="text"
               class="input"
-              placeholder="Street Address Line 2"
             />
+            <div class="sub-label">Street Address Line 2</div>
           </div>
 
           <div class="two-columns">
             <div class="field">
-              <input id="city" type="text" class="input" placeholder="City" />
+              <input id="city" type="text" class="input" />
+              <div class="sub-label">City</div>
             </div>
             <div class="field">
               <input
                 id="state"
                 type="text"
                 class="input"
-                placeholder="State / Province"
               />
+              <div class="sub-label">State / Province</div>
             </div>
           </div>
 
@@ -86,8 +89,8 @@
               id="postalCode"
               type="text"
               class="input"
-              placeholder="Postal / Zip Code"
             />
+            <div class="sub-label">Postal / Zip Code</div>
           </div>
           <div class="error-message"></div>
         </section>
@@ -102,7 +105,7 @@
               id="phoneNumber"
               type="tel"
               class="input"
-              placeholder="Numbers only"
+              placeholder="(000) 000-0000"
             />
           </div>
           <div class="error-message"></div>
@@ -116,9 +119,11 @@
               id="email"
               type="email"
               class="input"
-              placeholder="example@domain.com"
+              placeholder="ex: email@yahoo.com"
             />
           </div>
+                        <div class="sub-label">example@example.com</div>
+
           <div class="error-message"></div>
         </section>
 
@@ -136,7 +141,7 @@
               <option value="newspaper">Newspaper</option>
               <option value="internet">Internet</option>
               <option value="magazine">Magazine</option>
-              <option value="other">Other (Please specify...)</option>
+              <option value="other">Other</option>
             </select>
           </div>
           <div class="error-message"></div>
@@ -155,7 +160,6 @@
               id="otherText"
               type="text"
               class="input"
-              placeholder="Please specify..."
             />
           </div>
           <div class="error-message"></div>
@@ -294,7 +298,7 @@
         </div>
         <h2 class="modal-title">Thank You!</h2>
         <p class="modal-text">Your submission has been received.</p>
-        <button id="modalOkBtn" class="submit-btn modal-btn">OK</button>
+        <button id="modalOkBtn" class="submit-btn modal-btn">Ok!</button>
       </div>
     </div>
 

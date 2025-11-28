@@ -8,12 +8,11 @@
   --table-color: rgb(195, 202, 216);
   --green-color: rgb(24, 189, 91);
   --border-color: rgb(221, 225, 234);
-  --shadow-soft-08:rgba(15, 23, 42, 0.08);
-    --light-grey: rgb(216, 220, 226);
+  --shadow-soft-08: rgba(15, 23, 42, 0.08);
+  --light-grey: rgb(216, 220, 226);
 
-  --bg-page:#f4f5f9;
-  --white:#ffffff;
-
+  --bg-page: #f4f5f9;
+  --white: #ffffff;
 }
 
 *,
@@ -36,6 +35,14 @@ body {
   justify-content: center;
   padding: 40px 16px;
 }
+/* Make ONLY the first and last dividers full width */
+.form-card .divider:first-of-type,
+.form-card .divider:last-of-type {
+  margin-left: -32px;
+  margin-right: -32px;
+  width: calc(100% + 64px);
+}
+
 
 .form-card {
   width: 100%;
@@ -43,7 +50,7 @@ body {
   background: var(--white);
   border-radius: 4px;
   padding: 24px 32px 32px;
-  box-shadow: 0 4px 18px   --shadow-soft-08;
+  box-shadow: 0 4px 18px var(--shadow-soft-08);
 }
 
 .form-title {
@@ -130,6 +137,8 @@ body {
   margin-left: -10px;
   margin-right: -10px;
   border: 1px solid var(--dark-red);
+    background:var(--light-red);
+
 }
 
 .form-group.has-error .input {
@@ -138,9 +147,17 @@ body {
 
 .error-message {
   font-size: 11px;
-  font-weight: 600; 
+  font-weight: 600;
   margin-top: 4px;
   min-height: 14px;
+}
+
+.form-group.has-error .error-message {
+  background: var(--dark-red);
+  color: white;
+  padding: 6px 8px;
+  border-radius: 4px;
+  font-weight: 500;
 }
 
 /* Checkboxes */
@@ -172,7 +189,6 @@ body {
 
 /* References table */
 
-
 .refs-table {
   width: 100%;
   border-collapse: collapse;
@@ -185,7 +201,6 @@ body {
 .refs-table td {
   border: 1px solid var(--table-color);
   padding: 4px 6px;
-  /* background: var(--light-grey);   */
 }
 
 .refs-table thead {
@@ -196,8 +211,7 @@ body {
 .refs-index {
   width: 50px;
   text-align: center;
-    background: var(--light-grey);
-
+  background: var(--light-grey);
 }
 
 .table-input {
@@ -291,10 +305,6 @@ body {
   color: var(--secondary-text);
 }
 
-/* .modal-btn {
-  width: 100%;
-} */
-
 .hidden {
   display: none;
 }
@@ -310,3 +320,16 @@ body {
     margin-right: -4px;
   }
 }
+
+.refs-table thead th.refs-index {
+  background: var(--white);  
+  border: none;
+  padding: 0;
+}
+
+/* Remove the border above the cell under it */
+.refs-table tbody tr:first-child td.refs-index {
+  border-top: none;
+}
+
+

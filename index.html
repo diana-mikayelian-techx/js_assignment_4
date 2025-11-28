@@ -14,8 +14,11 @@
   </head>
   <body>
     <main class="page-wrapper">
-      <form id="customerForm" class="form-card" novalidate>
+     <form id="customerForm" class="form-card" novalidate>
         <h1 class="form-title">Customer Details:</h1>
+
+        <!-- 🔹 Divider under title -->
+        <hr class="divider" />
 
         <!-- Full name -->
         <section id="fullNameGroup" class="form-section form-group">
@@ -181,7 +184,7 @@
           <label class="section-label">
             Suggestions if any for further improvement:
           </label>
-          <textarea
+          <textarea 
             id="suggestions"
             class="input textarea"
             rows="4"
@@ -281,6 +284,9 @@
           </table>
         </section>
 
+        <!-- 🔹 Divider under table -->
+        <hr class="divider" />
+        
         <!-- Submit -->
         <div class="form-actions">
           <button type="submit" class="submit-btn">Submit</button>
@@ -298,7 +304,7 @@
         </div>
         <h2 class="modal-title">Thank You!</h2>
         <p class="modal-text">Your submission has been received.</p>
-        <button id="modalOkBtn" class="submit-btn modal-btn">Ok!</button>
+        <button id="modalOkBtn" class="submit-btn modal-btn">Ok</button>
       </div>
     </div>
 

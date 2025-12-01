@@ -35,14 +35,14 @@ body {
   justify-content: center;
   padding: 40px 16px;
 }
-/* Make ONLY the first and last dividers full width */
+
+/* 1st & last dividers with length */
 .form-card .divider:first-of-type,
 .form-card .divider:last-of-type {
   margin-left: -32px;
   margin-right: -32px;
   width: calc(100% + 64px);
 }
-
 
 .form-card {
   width: 100%;
@@ -137,8 +137,7 @@ body {
   margin-left: -10px;
   margin-right: -10px;
   border: 1px solid var(--dark-red);
-    background:var(--light-red);
-
+  background: var(--light-red);
 }
 
 .form-group.has-error .input {
@@ -187,11 +186,12 @@ body {
   cursor: pointer;
 }
 
-/* References table */
+/* Table for references */
 
 .refs-table {
   width: 100%;
-  border-collapse: collapse;
+  border-collapse: separate; 
+  border-spacing: 0;         
   font-size: 12px;
   margin-top: 8px;
   background: var(--bg-page);
@@ -205,7 +205,11 @@ body {
 
 .refs-table thead {
   background: var(--light-grey);
-  font-weight: 500;
+}
+
+.refs-table th {
+  font-weight: 400;
+  font-size: 12px;
 }
 
 .refs-index {
@@ -227,7 +231,7 @@ body {
   box-shadow: 0 0 0 2px var(--light-blue);
 }
 
-/* Submit */
+/* Submit Button */
 
 .form-actions {
   margin-top: 24px;
@@ -309,27 +313,26 @@ body {
   display: none;
 }
 
-/* Small screens */
-@media (max-width: 600px) {
-  .form-card {
-    padding: 20px 16px 24px;
-  }
 
-  .form-group.has-error {
-    margin-left: -4px;
-    margin-right: -4px;
-  }
-}
 
 .refs-table thead th.refs-index {
-  background: var(--white);  
+  background: var(--white);
   border: none;
   padding: 0;
 }
 
-/* Remove the border above the cell under it */
 .refs-table tbody tr:first-child td.refs-index {
   border-top: none;
 }
 
 
+
+.refs-table thead th:nth-child(2) {
+  border-top-left-radius: 5px;
+  overflow: hidden;
+}
+
+.refs-table tbody tr:first-child td.refs-index {
+  border-top-left-radius: 5px;
+  overflow: hidden;
+}

@@ -6,7 +6,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const otherInput = document.getElementById("otherText");
 
   const modal = document.getElementById("successModal");
-  const modalOkBtn = document.getElementById("modalOkBtn");
 
   // helper: clear error state
   function clearErrors() {
@@ -47,7 +46,6 @@ document.addEventListener("DOMContentLoaded", () => {
     modal.classList.remove("show");
   }
 
-  modalOkBtn.addEventListener("click", closeModal);
   modal.addEventListener("click", (e) => {
     if (e.target === modal) closeModal();
   });
